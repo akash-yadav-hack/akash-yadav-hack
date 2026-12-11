@@ -1,16 +1,16 @@
 <div align="center">
 
-<!-- Animated Header Banner -->
+<!-- Animated Top Wave Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=210&section=header&text=Akash%20Yadav&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Builder&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Akash Yadav Header" />
 
-<!-- Typing Animation -->
+<!-- Dynamic Typing Animation -->
 <a href="https://itsmeakashyadav.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&width=660&lines=Building+Scalable+Full-Stack+%26+AI+Products+%F0%9F%9A%80;Creator+of+ShopSphere+%7C+Hackathon+Winner+%F0%9F%8F%86;Shipping+Clean+UI%2C+APIs+%26+Tech+Reels+%F0%9F%8E%AC" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&width=650&lines=Building+Scalable+Full-Stack+%26+AI+Products+%F0%9F%9A%80;Creator+of+ShopSphere+%7C+Hackathon+Winner+%F0%9F%8F%86;Shipping+Clean+UI%2C+APIs+%26+Tech+Reels+%F0%9F%8E%AC" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
-<!-- Social & Portfolio Logo Badges -->
+<!-- Clean Icon Links (No Broken Icons) -->
 <a href="https://itsmeakashyadav.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
@@ -41,17 +41,20 @@
 
 ---
 
-### 🛠️ Web Dev Tech Stack
+### 🛠️ Tech Stack
 
-<!-- Horizontally Moving Icons + Names SVG -->
-<img src="./.github/assets/tech-stack.svg" width="100%" alt="Animated Web Dev Tech Stack" />
+<!-- Tech Stack Icons Row -->
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,html,css,nodejs,express,mongodb,git,github,linux" alt="Tech Stack Icons" />
+  </a>
+</p>
 
-| Web Dev Layer | Stack |
+| Category | Technologies |
 | :--- | :--- |
-| **Frontend** | HTML5, CSS3, JavaScript, TypeScript, React.js, Next.js, Tailwind CSS |
-| **Backend & APIs** | Node.js, Express.js, REST APIs |
-| **Database** | MongoDB, Mongoose |
-| **Dev & Deployment** | Git, GitHub, Vercel, Linux / WSL |
+| **Frontend** | Next.js, React, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3 |
+| **Backend & Databases** | Node.js, Express, MongoDB, Mongoose, REST APIs |
+| **AI & Tooling** | LLM / AI Integrations, Git, GitHub, Linux / WSL |
 
 ---
 
@@ -63,5 +66,5 @@
 
 ---
 
-<!-- Animated Footer Wave -->
+<!-- Animated Bottom Wave Footer -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:1E3A8A,100:0F172A&height=110&section=footer" width="100%" alt="Footer Wave" />
