@@ -10,7 +10,7 @@
 
 <br/><br/>
 
-<!-- Clean Icon Links (No Broken Icons) -->
+<!-- Brand Logo Links -->
 <a href="https://itsmeakashyadav.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
@@ -41,20 +41,98 @@
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Web Dev Tech Stack
 
-<!-- Tech Stack Icons Row -->
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,html,css,nodejs,express,mongodb,git,github,linux" alt="Tech Stack Icons" />
-  </a>
-</p>
+<!-- Horizontal Scrolling Web Dev Tech Stack SVG -->
+<div align="center">
+  <svg width="100%" height="96" viewBox="0 0 900 96" xmlns="http://www.w3.org/2000/svg">
+    <style>
+      .track {
+        animation: scroll-x 18s linear infinite;
+      }
+      @keyframes scroll-x {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-900px); }
+      }
+      .pill-bg { fill: #0F172A; stroke: #1E293B; stroke-width: 1.5; }
+      .label { fill: #F8FAFC; font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 600; }
+      .dot { fill: #38BDF8; }
+    </style>
 
-| Category | Technologies |
+    <!-- Set 1 -->
+    <g class="track">
+      <g transform="translate(10, 22)">
+        <rect class="pill-bg" width="130" height="48" rx="10" />
+        <circle class="dot" cx="22" cy="24" r="5" />
+        <text class="label" x="35" y="29">HTML5 / CSS3</text>
+      </g>
+      <g transform="translate(152, 22)">
+        <rect class="pill-bg" width="128" height="48" rx="10" />
+        <circle class="dot" cx="22" cy="24" r="5" />
+        <text class="label" x="35" y="29">JavaScript</text>
+      </g>
+      <g transform="translate(292, 22)">
+        <rect class="pill-bg" width="126" height="48" rx="10" />
+        <circle class="dot" cx="22" cy="24" r="5" />
+        <text class="label" x="35" y="29">TypeScript</text>
+      </g>
+      <g transform="translate(430, 22)">
+        <rect class="pill-bg" width="110" height="48" rx="10" />
+        <circle class="dot" cx="22" cy="24" r="5" />
+        <text class="label" x="35" y="29">React.js</text>
+      </g>
+      <g transform="translate(552, 22)">
+        <rect class="pill-bg" width="110" height="48" rx="10" />
+        <circle class="dot" cx="22" cy="24" r="5" />
+        <text class="label" x="35" y="29">Next.js</text>
+      </g>
+      <g transform="translate(674, 22)">
+        <rect class="pill-bg" width="132" height="48" rx="10" />
+        <circle class="dot" cx="22" cy="24" r="5" />
+        <text class="label" x="35" y="29">Tailwind CSS</text>
+      </g>
+
+      <!-- Duplicate Set for Seamless Loop -->
+      <g transform="translate(910, 22)">
+        <rect class="pill-bg" width="130" height="48" rx="10" />
+        <circle class="dot" cx="22" cy="24" r="5" />
+        <text class="label" x="35" y="29">HTML5 / CSS3</text>
+      </g>
+      <g transform="translate(1052, 22)">
+        <rect class="pill-bg" width="128" height="48" rx="10" />
+        <circle class="dot" cx="22" cy="24" r="5" />
+        <text class="label" x="35" y="29">JavaScript</text>
+      </g>
+      <g transform="translate(1192, 22)">
+        <rect class="pill-bg" width="126" height="48" rx="10" />
+        <circle class="dot" cx="22" cy="24" r="5" />
+        <text class="label" x="35" y="29">TypeScript</text>
+      </g>
+      <g transform="translate(1330, 22)">
+        <rect class="pill-bg" width="110" height="48" rx="10" />
+        <circle class="dot" cx="22" cy="24" r="5" />
+        <text class="label" x="35" y="29">React.js</text>
+      </g>
+      <g transform="translate(1452, 22)">
+        <rect class="pill-bg" width="110" height="48" rx="10" />
+        <circle class="dot" cx="22" cy="24" r="5" />
+        <text class="label" x="35" y="29">Next.js</text>
+      </g>
+      <g transform="translate(1574, 22)">
+        <rect class="pill-bg" width="132" height="48" rx="10" />
+        <circle class="dot" cx="22" cy="24" r="5" />
+        <text class="label" x="35" y="29">Tailwind CSS</text>
+      </g>
+    </g>
+  </svg>
+</div>
+
+| Web Dev Layer | Stack |
 | :--- | :--- |
-| **Frontend** | Next.js, React, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3 |
-| **Backend & Databases** | Node.js, Express, MongoDB, Mongoose, REST APIs |
-| **AI & Tooling** | LLM / AI Integrations, Git, GitHub, Linux / WSL |
+| **Frontend** | HTML5, CSS3, JavaScript, TypeScript, React.js, Next.js, Tailwind CSS |
+| **Backend & APIs** | Node.js, Express.js, REST APIs |
+| **Database** | MongoDB, Mongoose |
+| **Dev & Deployment** | Git, GitHub, Vercel, Linux / WSL |
 
 ---
 
