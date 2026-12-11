@@ -8,14 +8,24 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&width=650&lines=Building+Scalable+Full-Stack+%26+AI+Products+%F0%9F%9A%80;Creator+of+ShopSphere+%7C+Hackathon+Winner+%F0%9F%8F%86;Shipping+Clean+UI%2C+APIs+%26+Tech+Reels+%F0%9F%8E%AC" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
-<!-- Social & Portfolio Badges -->
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://itsmeakashyadav.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aakash-yadavv/)
-[![YouTube](https://img.shields.io/badge/YouTube-Watch_Videos-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@its.aka_akash)
-[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/itsakaakshay)
-[![Instagram](https://img.shields.io/badge/Instagram-Reels_%26_Tech-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/its.aka_akash/)
+<!-- Clean Icon Links (No Broken Icons) -->
+<a href="https://itsmeakashyadav.vercel.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://www.linkedin.com/in/aakash-yadavv/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://www.youtube.com/@its.aka_akash" target="_blank">
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+</a>
+<a href="https://x.com/itsakaakshay" target="_blank">
+  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+</a>
+<a href="https://www.instagram.com/its.aka_akash/" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
 
 </div>
 
@@ -32,6 +42,13 @@
 ---
 
 ### 🛠️ Tech Stack
+
+<!-- Tech Stack Icons Row -->
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,html,css,nodejs,express,mongodb,git,github,linux" alt="Tech Stack Icons" />
+  </a>
+</p>
 
 | Category | Technologies |
 | :--- | :--- |
